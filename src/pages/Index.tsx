@@ -8,10 +8,15 @@ import SubjectsOffered from "../components/SubjectsOffered";
 import TestimonialsCarousel from "../components/TestimonialsCarousel";
 import FAQAccordion from "../components/FAQAccordion";
 import Footer from "../components/Footer";
+import { OrganizationJsonLd, LocalBusinessJsonLd } from "../components/seo/JsonLd";
 
 const Index = () => {
   return (
     <div className="min-h-screen">
+      {/* SEO Schema Markup */}
+      <OrganizationJsonLd />
+      <LocalBusinessJsonLd />
+      
       {/* Skip to content link for accessibility */}
       <a 
         href="#main-content" 

@@ -1,14 +1,40 @@
+# ThinkBridge Robots.txt
+# https://thinkbridgetutoring.com
+
+User-agent: *
+Allow: /
+
+# Disallow admin and internal paths
+Disallow: /admin
+Disallow: /admin/*
+Disallow: /tutor
+Disallow: /tutor/*
+Disallow: /api/
+
+# Allow all major search engines and AI crawlers
 User-agent: Googlebot
 Allow: /
 
 User-agent: Bingbot
 Allow: /
 
-User-agent: Twitterbot
+User-agent: GPTBot
 Allow: /
 
-User-agent: facebookexternalhit
+User-agent: ChatGPT-User
 Allow: /
 
-User-agent: *
+User-agent: Claude-Web
 Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Anthropic-AI
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Sitemap location
+Sitemap: https://thinkbridgetutoring.com/sitemap.xml

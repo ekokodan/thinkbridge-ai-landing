@@ -65,19 +65,24 @@ const Footer = () => {
             <h3 className="font-semibold mb-4 text-lg">Resources</h3>
             <ul className="space-y-2">
               <li>
-                <a href="#" className="text-white/70 hover:text-white transition-colors">
+                <Link to="/blog" className="text-white/70 hover:text-white transition-colors">
                   Blog
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#" className="text-white/70 hover:text-white transition-colors">
-                  Learning Center
-                </a>
+                <Link to="/resources" className="text-white/70 hover:text-white transition-colors">
+                  Free Study Guides
+                </Link>
               </li>
               <li>
-                <a href="#" className="text-white/70 hover:text-white transition-colors">
-                  Success Stories
-                </a>
+                <Link to="/french-level-test" className="text-white/70 hover:text-white transition-colors">
+                  French Level Test
+                </Link>
+              </li>
+              <li>
+                <Link to="/math-readiness-quiz" className="text-white/70 hover:text-white transition-colors">
+                  Math Readiness Quiz
+                </Link>
               </li>
               <li>
                 <Link to="/#faq" className="text-white/70 hover:text-white transition-colors">

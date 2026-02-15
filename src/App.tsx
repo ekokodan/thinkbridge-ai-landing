@@ -24,6 +24,13 @@ import ContentManagement from '@/pages/admin/ContentManagement';
 import PaymentManagement from '@/pages/admin/PaymentManagement';
 import CalendarManagement from '@/pages/admin/CalendarManagement';
 import NotificationCenter from '@/pages/admin/NotificationCenter';
+// Blog pages
+import BlogPage from '@/pages/blog/BlogPage';
+import BlogPostPage from '@/pages/blog/BlogPostPage';
+// Funnel pages
+import FrenchLevelTestPage from '@/pages/funnels/FrenchLevelTestPage';
+import MathReadinessQuizPage from '@/pages/funnels/MathReadinessQuizPage';
+import FreeResourcesPage from '@/pages/funnels/FreeResourcesPage';
 
 const queryClient = new QueryClient({
   defaultOptions: {
@@ -50,6 +57,15 @@ function App() {
           <Route path="/waitlist" element={<WaitlistPage />} />
           <Route path="/join-tutor" element={<JoinTutorPage />} />
           <Route path="/booking/*" element={<BookingLayout><div /></BookingLayout>} />
+          
+          {/* Blog Routes */}
+          <Route path="/blog" element={<BlogPage />} />
+          <Route path="/blog/:slug" element={<BlogPostPage />} />
+          
+          {/* Funnel/Lead Gen Routes */}
+          <Route path="/french-level-test" element={<FrenchLevelTestPage />} />
+          <Route path="/math-readiness-quiz" element={<MathReadinessQuizPage />} />
+          <Route path="/resources" element={<FreeResourcesPage />} />
           
           {/* Tutor Routes */}
           <Route path="/tutor" element={<TutorLayout />}>
